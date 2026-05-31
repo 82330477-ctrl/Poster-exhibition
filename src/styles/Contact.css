@@ -1,0 +1,22 @@
+.con{
+  width: 100%;
+  min-height: 80vh;
+  display: flex;
+  background-color: rgb(126, 240, 206);
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.con h1 {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+.con a {
+  color: #2d0dcb;
+}
+.con p {
+  font-size: 20px;
+  margin: 10px;
+}
+
+

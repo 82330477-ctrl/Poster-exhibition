@@ -1,0 +1,26 @@
+.nav {
+height: 60px;
+  background-color: #46054e;
+display: flex;
+  width: 100%;
+  color: #fde8e8;
+justify-content: space-between;
+  align-items: center;
+padding: 0 30px;
+  box-sizing: border-box;
+}
+.nav .pages a:hover{
+    color: #800f5b;
+}
+.nav .pages a{
+font-weight: 600;
+    text-decoration: none;
+color: rgb(232, 240, 240);
+font-size: 18px;
+}.nav .title{
+    color: #f0e8e8;
+    margin: 0;
+}
+.nav .pages{
+    display: flex;gap: 20px;align-items: center;
+}

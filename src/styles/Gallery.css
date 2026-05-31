@@ -1,0 +1,16 @@
+.gal{
+  width: 100%;
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color:rgb(248, 228, 201) ;
+}
+.gal ol {
+  font-size: 20px;
+  color: rgb(69, 1, 67);
+}
+.gal h1{
+    color: rgb(65, 2, 73);
+}

@@ -1,0 +1,59 @@
+.pos{
+  width: 100%;
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgb(194, 129, 240);
+  padding: 30px;
+  box-sizing: border-box;
+}
+.pos h1 {
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+.pos input {
+  height: 35px;
+  width: 200px;
+  margin: 5px;
+  border: 1px solid #596470;
+  padding: 5px;
+  font-size: 14px;
+}
+
+
+
+
+
+
+.posters button {
+  margin: 10px;
+  padding: 8px 20px;
+  background-color: #596470;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+
+
+.posters table {
+  margin-top: 20px;
+  border-collapse: collapse;
+  width: 80%;
+}
+.posters th {
+  background-color: #596470;
+  color: white;
+  padding: 10px;
+}
+
+
+
+
+
+.posters td {
+  padding: 8px;
+  text-align: center;
+}
